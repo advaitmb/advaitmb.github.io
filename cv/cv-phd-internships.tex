@@ -1,0 +1,84 @@
+% !TEX TS-program = luatex
+% Awesome Source CV template by Christophe Roger (Darwiin), modified by Advait Bhat.
+% Template license: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+\documentclass[localFont,alternative]{yaac-another-awesome-cv}
+\usepackage{tabularx}
+
+\name{}{Advait Bhat}
+\tagline{PhD Student, University of Washington}
+\socialinfo{
+  \sociallink{\websiteSymbol}{https://advaitmb.com/}{advaitmb.com}
+  \email{advaitmb@cs.washington.edu}
+  \scholar{https://scholar.google.com/citations?user=lFBWQb0AAAAJ}
+  \vspace{-3mm}
+}
+\hypersetup{pdftitle={Advait Bhat - Short CV for PhD Internships},pdfauthor={Advait Bhat}}
+\setlength{\LTpre}{4pt}
+\setlength{\LTpost}{6pt}
+\renewcommand{\emptySeparator}{\noalign{\vskip 7pt}}
+\renewcommand{\baselinestretch}{1.1}
+
+\begin{document}
+\setlength{\rightcolumnlength}{\dimexpr\linewidth-\leftcolumn-4\tabcolsep-\arrayrulewidth\relax}
+\makecvheader
+
+\sectionTitle{Education}{}
+\begin{educations}
+  \education
+    {Present}{University of Washington | Allen School of CSE}{Seattle, WA}{}
+    {Sep 2024}{Ph.D. in Computer Science \& Engineering | Advisor: \href{https://homes.cs.washington.edu/~althoff/}{Prof. Tim Althoff}}
+  \emptySeparator
+  \education
+    {Jul 2021}{Indian Institute of Technology Bombay | IDC School of Design}{Mumbai, India}{}
+    {Jul 2016}{Dual Degree in Design (B.Des. + M.Des., Interaction Design)}
+\end{educations}
+
+\sectionTitle{Research Interests}{}
+\vspace{2mm}
+I study psychological safety in human--AI interaction and build user modeling methods from large-scale behavioral data. I am interested in how AI systems shape what people think, write and share.
+\par\vspace{2mm}
+
+\sectionTitle{Research Experience}{}
+\begin{experiences}
+  \researchexperience
+    {Present}{University of Washington | \href{https://bdata.uw.edu/}{Behavioral Data Science Lab}}{Seattle, WA}{}
+    {Sep 2024}{\textit{PhD Student}
+      \begin{itemize}
+        \item \textbf{Chatbot safety in mental health contexts.} I am designing a participatory study with people who use chatbots. Through interviews, diaries and workshops, we will examine what makes an interaction feel unsafe and whether simulated conversations reflect the situations users want to test.
+        \item \textbf{Memory and user modeling.} I built a benchmark to test how well language models can predict a person's views from their past writing. I compare a profile summary, retrieval of relevant past writing and a combination of the two.
+        \item Co-authored \href{https://openreview.net/forum?id=46AQ4qaWqQ}{SynthWorlds}, a benchmark that uses parallel worlds to separate multi-step reasoning from recall of memorized facts.
+      \end{itemize}
+    }
+  \emptySeparator
+  \researchexperience
+    {Jul 2024}{Microsoft Research India}{Bangalore, India}{}
+    {Jul 2022}{\textit{Pre-Doctoral Research Fellow}
+      \begin{itemize}
+        \item Designed a Marathi financial literacy curriculum that workers read aloud to generate speech data on Karya. In a two-week study with 55 workers, financial knowledge scores improved from pre-test to post-test (Cohen's $d=1.32$).
+      \end{itemize}
+    }
+  \emptySeparator
+  \researchexperience
+    {2023}{Cornell Tech | Social Technologies Lab}{Remote}{}
+    {Feb 2021}{\textit{Visiting Researcher}
+      \begin{itemize}
+        \item Built an AI writing assistant and a tool to replay writing sessions. In a randomized experiment with 1,506 participants, we found that biased suggestions shifted both the views writers expressed and those they reported afterwards.
+        \item Analyzed 1,291 co-writing sessions and interviewed 19 writers. We found that writers often evaluated and extended AI suggestions before they had finished forming their own ideas.
+      \end{itemize}
+    }
+\end{experiences}
+
+\sectionTitle{Selected Publications}{}
+\vspace{2mm}
+\begin{tabularx}{\linewidth}{@{}r@{\hspace{1em}}>{\raggedright\arraybackslash}X@{}}
+  \keywordsentry{PNAS 2026}{\href{https://doi.org/10.1073/pnas.2600684123}{Human preferences are susceptible to covertly misaligned AI advice}}
+  \keywordsentry{ICLR 2026}{\href{https://openreview.net/forum?id=46AQ4qaWqQ}{SynthWorlds: Controlled Parallel Worlds for Disentangling Reasoning and Knowledge in Language Models}}
+  \keywordsentry{CHI 2026}{\href{https://doi.org/10.1145/3772318.3791529}{Reactive Writers: How Co-Writing with AI Changes How We Engage with Ideas} \emph{(first author)}}
+  \keywordsentry{Science Advances 2026}{\href{https://doi.org/10.1126/sciadv.adw5578}{Biased AI writing assistants shift users' attitudes on societal issues}}
+  \keywordsentry{ACM JCSS 2024}{\href{https://doi.org/10.1145/3663775}{Speaking in Terms of Money: Financial Knowledge Acquisition via Speech Data Generation} \mbox{\emph{(co-first author)}}}
+\end{tabularx}
+\par\vspace{2mm}
+\textbf{Best Paper Honorable Mentions} at
+\href{https://doi.org/10.1145/3544548.3581196}{CHI 2023} and
+\href{https://doi.org/10.1145/3581641.3584060}{IUI 2023}.
+\end{document}
