@@ -15,14 +15,19 @@
 \setlength{\LTpre}{0pt}
 \setlength{\LTpost}{0pt}
 \renewcommand{\emptySeparator}{\noalign{\vskip 6pt}}
-\titleformat{\section}{\Large\raggedright\color{accentcolor}}{}{0pt}{}
+\titleformat{\section}{\Large\bfseries\raggedright\color{accentcolor}}{}{0pt}{}
 \titlespacing*{\section}{0pt}{9pt}{5pt}
 \renewcommand{\baselinestretch}{1.05}
+
+\renewcommand{\user}[2]{{\color{accentcolor}\huge\bfseries\ignorespaces#1 #2}}
+\colorlet{cvmetadata}{black!72}
+\newcommand{\cvdetail}[1]{{\small\mdseries\color{cvmetadata}#1}}
+\newcommand{\publicationgroup}[1]{{\fontsize{11pt}{13pt}\selectfont\bfseries #1\par}}
 
 \newcommand{\shortpublication}[4]{%
   \par\addvspace{5pt}%
   \textbf{\href{#1}{#2}}\par
-  {\small #3.\enspace \textit{#4}\par}%
+  {\small #3.\enspace {\color{cvmetadata}\textit{#4}}\par}%
 }
 \newcommand{\advait}{\textbf{Advait Bhat}}
 
@@ -37,19 +42,19 @@ I study psychological safety in human--AI interaction and how AI systems model i
 \section{Education}
 \begin{educations}
   \education
-    {Present}{University of Washington | Allen School of CSE}{Seattle, WA}{}
-    {Sep 2024}{Ph.D. in Computer Science \& Engineering | Advisor: \href{https://homes.cs.washington.edu/~althoff/}{Prof. Tim Althoff}}
+    {\cvdetail{Present}}{University of Washington | Allen School of CSE}{\cvdetail{Seattle, WA}}{}
+    {\cvdetail{Sep 2024}}{Ph.D. in Computer Science \& Engineering | Advisor: \href{https://homes.cs.washington.edu/~althoff/}{Prof. Tim Althoff}}
   \emptySeparator
   \education
-    {Jul 2021}{Indian Institute of Technology Bombay | IDC School of Design}{Mumbai, India}{}
-    {Jul 2016}{Dual Degree in Design (B.Des. + M.Des., Interaction Design)}
+    {\cvdetail{Jul 2021}}{Indian Institute of Technology Bombay | IDC School of Design}{\cvdetail{Mumbai, India}}{}
+    {\cvdetail{Jul 2016}}{Dual Degree in Design (B.Des. + M.Des., Interaction Design)}
 \end{educations}
 
 \section{Research Experience}
 \begin{experiences}
   \researchexperience
-    {Present}{University of Washington | \href{https://bdata.uw.edu/}{Behavioral Data Science Lab}}{Seattle, WA}{}
-    {Sep 2024}{\textit{PhD Student}
+    {\cvdetail{Present}}{University of Washington | \href{https://bdata.uw.edu/}{Behavioral Data Science Lab}}{\cvdetail{Seattle, WA}}{}
+    {\cvdetail{Sep 2024}}{\textit{PhD Student}
       \begin{itemize}[itemsep=2pt]
         \item \textbf{Participatory evaluation of chatbot safety.} I am designing a study in which chatbot users define what harm means to them and help build simulations to test chatbot responses in mental health contexts.
         \item \textbf{Agent memory and user modeling.} I built a benchmark to test how well language models infer a \mbox{person's views} from past writing, comparing summaries with retrieved passages.
@@ -57,8 +62,8 @@ I study psychological safety in human--AI interaction and how AI systems model i
     }
   \emptySeparator
   \researchexperience
-    {2023}{Cornell Tech | Social Technologies Lab}{Remote}{}
-    {Feb 2021}{\textit{Visiting Researcher}
+    {\cvdetail{2023}}{Cornell Tech | Social Technologies Lab}{\cvdetail{Remote}}{}
+    {\cvdetail{Feb 2021}}{\textit{Visiting Researcher}
       \begin{itemize}[itemsep=2pt]
         \item Built an AI writing assistant for a randomized experiment with 1,506 participants. Biased suggestions shifted both the views people expressed in writing and those they reported afterwards.
         \item Analyzed 1,291 co-writing sessions and interviewed 19 writers. Writers often began evaluating and extending AI suggestions before they had finished forming their own ideas.
@@ -66,14 +71,14 @@ I study psychological safety in human--AI interaction and how AI systems model i
     }
   \emptySeparator
   \researchexperience
-    {Jul 2024}{Microsoft Research India}{Bangalore, India}{}
-    {Jul 2022}{\textit{Pre-Doctoral Research Fellow}\\
+    {\cvdetail{Jul 2024}}{Microsoft Research India}{\cvdetail{Bangalore, India}}{}
+    {\cvdetail{Jul 2022}}{\textit{Pre-Doctoral Research Fellow}\\
     Designed and evaluated a Marathi financial literacy curriculum for paid speech data collection on Karya.}
 \end{experiences}
 
 \section{Selected Publications}
 {\setlength{\parskip}{0pt}\raggedright
-\textbf{AI influence and writing}\par
+\publicationgroup{AI influence and writing}
 \shortpublication
   {https://doi.org/10.1145/3772318.3791529}
   {Reactive Writers: How Co-Writing with AI Changes How We Engage with Ideas}
@@ -105,7 +110,7 @@ I study psychological safety in human--AI interaction and how AI systems model i
   {\advait, Saaket Agashe, Anirudha Joshi}
   {HCI+NLP Workshop at EACL, Apr 2021}
 \par\addvspace{8pt}
-\textbf{Other publications}\par
+\publicationgroup{Other publications}
 \shortpublication
   {https://openreview.net/forum?id=46AQ4qaWqQ}
   {SynthWorlds: Controlled Parallel Worlds for Disentangling Reasoning and Knowledge in Language Models}
